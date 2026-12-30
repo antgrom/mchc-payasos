@@ -1,0 +1,13 @@
+name = "Configurable"
+filename = "configurable-3.5.3+26.3-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "71ef18bf3125c32766ab3ee144f174ea24f06253"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9191031
+project-id = 1092048

@@ -1,0 +1,13 @@
+name = "FPS Reducer"
+filename = "FpsReducer2-fabric-26.1-2.16.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d219ed9687ad82d93d2617a0e385d6508899cf8d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7808337
+project-id = 280294

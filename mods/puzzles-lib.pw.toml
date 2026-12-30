@@ -1,0 +1,13 @@
+name = "Puzzles Lib"
+filename = "puzzleslib-v26.1.16-mc26.1.x+fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f0c40b38e955c5b077092fe7617ee3c76b78c1cb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9129961
+project-id = 495476

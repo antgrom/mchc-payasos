@@ -1,0 +1,13 @@
+name = "Sound Physics Remastered"
+filename = "sound-physics-remastered-fabric-1.5.5-26.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d47b768db41773a5f9d495862b10a6b09cbd52bf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10138962
+project-id = 535489

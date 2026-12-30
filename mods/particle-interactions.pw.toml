@@ -1,0 +1,13 @@
+name = "Particle Interactions"
+filename = "eg_particle_interactions-0.10.0-alpha.1+26.1.2-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ca76abb378000f02818a09bbb1449ab82c9bd9a8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8268710
+project-id = 1235471

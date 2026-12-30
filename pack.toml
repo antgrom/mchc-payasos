@@ -1,0 +1,13 @@
+name = "MCHC Payasos"
+author = "antgrom"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "b3ba3687024b8ee11bd037f247d7d368f1c1140239a0982292287b29024f1bb2"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.1.2"

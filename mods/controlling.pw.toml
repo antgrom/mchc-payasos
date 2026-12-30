@@ -1,0 +1,13 @@
+name = "Controlling"
+filename = "Controlling-fabric-26.1.2-26.1.2.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "db70d3bc041eb7f66f31accc3bcfedd0ddfa7be4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8925602
+project-id = 250398

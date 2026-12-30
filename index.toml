@@ -1,0 +1,243 @@
+hash-format = "sha256"
+
+[[files]]
+file = "complementary-unbound.pw.toml"
+hash = "581a16be52cc14f4d2ef8928eebf78655576ba13f094bb42da0a22a858d6ab7c"
+metafile = true
+
+[[files]]
+file = "config/appleskin.json5"
+hash = "65edc28ca2bf6bd3e3684ae545fb74bcc0ec935a40d6ac60cb68c00c152e34fb"
+
+[[files]]
+file = "config/eg_particle_interactions.json"
+hash = "8e917273ac796af3af846af367102cb7cceab4a2093c1866dd82a1eda735e3de"
+
+[[files]]
+file = "config/emotecraft.json"
+hash = "af4a1e154f5374e95a2a8af3f789bf7855d8cbab265503177def1a17c5a7d6e1"
+
+[[files]]
+file = "config/entityculling.json"
+hash = "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe"
+
+[[files]]
+file = "config/fancytoasts/general.json"
+hash = "3cf4ac6cc6f220ad273c54330c2ff16f0016d06dff399b26eba72b8e7613add1"
+
+[[files]]
+file = "config/fancytoasts/toast.json"
+hash = "009e2ca1dc81151a0f6749b8c169e9ab49f59e5cb61fadd24bc7147ad3eb786b"
+
+[[files]]
+file = "config/fancytoasts/toast_filtering.json"
+hash = "1a88586b9259f0aa429848c03b10ebabdd9b6261ca5ff322cb7bb68b9d442116"
+
+[[files]]
+file = "config/forgeconfigapiport.toml"
+hash = "40dbe5b348f89b8ded62bcdfe32807ffc3e78fa8e0f81607a739580019fe5450"
+
+[[files]]
+file = "config/fpsreducer.json"
+hash = "d8040e501f9f1f8d4dfbcc4a39289cd23ba087d3f2e6c65aa43eecfcb9f37b35"
+
+[[files]]
+file = "config/inventoryhud.json"
+hash = "bc9b902313f6454d0a9beb265ab1dcd6c68da822c2978f0a21847ebbedde82c3"
+
+[[files]]
+file = "config/iris-excluded.json"
+hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
+
+[[files]]
+file = "config/iris.properties"
+hash = "397b0f271a42204222e3ef2c16143789ba3c1d417c81b6dbb98ca784cc38135f"
+
+[[files]]
+file = "config/jade/hide-blocks.json"
+hash = "309df4ae96864c19eae41b646d58497c85a73b1fc3c584e772ef4d5822794baa"
+
+[[files]]
+file = "config/jade/hide-entities.json"
+hash = "3741bb54a4535fb5a00fb0ee1f4386f3dd17834aebdf9e89c21fcd3307109709"
+
+[[files]]
+file = "config/jade/hide-mob-effects.json"
+hash = "085ae084a98180d4659ef60f9cf91281152a6e7b74a5a76c53f86e4f8f0d17f9"
+
+[[files]]
+file = "config/jade/jade.json"
+hash = "0ffa54dea26fd1ca72b20bb7e55e6ad01090866d795d9253b96b593e708d5f4c"
+
+[[files]]
+file = "config/jade/profiles/1/jade.json"
+hash = "c3b6a45b1092077089dfbe174c87614d9bdc9b4fed2ad0787dc8ca9661753c5a"
+
+[[files]]
+file = "config/jade/profiles/2/jade.json"
+hash = "2ba373e3b9d62e4e36e7c7d30703692156a6ca11d32d0e07654c632b64a90912"
+
+[[files]]
+file = "config/jade/profiles/3/jade.json"
+hash = "239ab6930a147a5be3e09af65f73f3c510f55aa0fb1da94523ee9676654c4390"
+
+[[files]]
+file = "config/jade/sort-order.json"
+hash = "cbf0e453555737c175133f46b0d1809ca687c870870becd041470647e98db296"
+
+[[files]]
+file = "config/lithium.properties"
+hash = "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be"
+
+[[files]]
+file = "config/notenoughanimations.json"
+hash = "f72dc2bce12a55066bd33e50c47b1ad33b1bdda65778cb5653d876e1fec3694d"
+
+[[files]]
+file = "config/presencefootsteps/updater.json"
+hash = "1e7c61df09c105e1eeca8cf3dcbdfeb976700e9904bcb3983fc7791adb7fad2e"
+
+[[files]]
+file = "config/presencefootsteps/userconfig.json5"
+hash = "90fab4d4fe137ee65a86934eab457c4c679a87f6bd3188a320e8c0ade3ef5112"
+
+[[files]]
+file = "config/sodium-fingerprint.json"
+hash = "96f56c2ebc8812217dadd0f57c6c605a4b1984d93d844e9d675744eedd62c59d"
+
+[[files]]
+file = "config/sodium-mixins.properties"
+hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
+
+[[files]]
+file = "config/sodium-options.json"
+hash = "680378d5c81a30954b884ac97e652dae550619876df8fb7997e2a6e9dc3fc489"
+
+[[files]]
+file = "config/sound_physics_remastered/occlusion.properties"
+hash = "ebbac45fbb3ca01487b85ffee9601b213b71896e6606fb297bcb0f3ac9c30ffb"
+
+[[files]]
+file = "config/sound_physics_remastered/reflectivity.properties"
+hash = "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a"
+
+[[files]]
+file = "config/sound_physics_remastered/sound_rates.properties"
+hash = "7e24a9384fc6925299acf735a7468a2074e36570e159c56e1346b13456fdf4d3"
+
+[[files]]
+file = "config/sound_physics_remastered/soundphysics.properties"
+hash = "d29dede3f214ee4b1aa03314f92c3f973c21ee6e26d173eba3d01a2083237b6d"
+
+[[files]]
+file = "config/transition.json"
+hash = "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c"
+
+[[files]]
+file = "config/trender.json"
+hash = "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "b226264b334321c57f06ac39e991a6dfaaabcb6a56b9276194821f6ebe1658c2"
+metafile = true
+
+[[files]]
+file = "mods/configurable.pw.toml"
+hash = "119c920c32a9f9b79ad181610a60b78f3df30baaea2de122404b79130ee770f2"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "4956f4381cc27d262cf6b986c63c916ab085c98d8c7895de24a40f3844526212"
+metafile = true
+
+[[files]]
+file = "mods/emotecraft.pw.toml"
+hash = "81c9157be14660604166f3dfe6e8fcf80a418b92bea7d792b373524590d6ce86"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "63d7508ea1e818c1db57a061c797d3bac70f67d96177c871b3892c78ebd50be2"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "de48533feead63befd9a82a570ba10dae17c61eb2356effcb500c1305f4f4c93"
+metafile = true
+
+[[files]]
+file = "mods/fancy-toasts.pw.toml"
+hash = "bb7b08ef010257dc4a4582e2a961d8262a19b4af73695c4b42d925b583ae11c3"
+metafile = true
+
+[[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "020ed6a1da1803f65e71716f65111f3e0e0f5f37e95038caa67c1484ffaff174"
+metafile = true
+
+[[files]]
+file = "mods/fps-reducer.pw.toml"
+hash = "c22258432788dbfcba84db2d5e1a7687368b8c37b164ca15c2c326829c11a202"
+metafile = true
+
+[[files]]
+file = "mods/inventory-hud-forge.pw.toml"
+hash = "bf6c0bcef662bfdd5d5dd55fd5c3e91ab683b51dd33090bfb833381e26b9f60b"
+metafile = true
+
+[[files]]
+file = "mods/irisshaders.pw.toml"
+hash = "e56dd0cd3f113a295011ddb9fae8d5f9dc8e15717aa712854200e438706ce285"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "47946dd9c9f30b16bc349a60c2c8c1209a81a2b2e6709ddd4acbec4381423f49"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "ed46754e3ced890c01017446d7f2659fc4502107c0a9a54aa68c9a7c6cfb57b9"
+metafile = true
+
+[[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "8738fa187d729f4b337a5e61036e7769891f801ffc59f09e959e9d1dbc8bbb39"
+metafile = true
+
+[[files]]
+file = "mods/particle-interactions.pw.toml"
+hash = "18307fa33efff326b598236a7c4c62537f12c6c1bb428cfa738cc7f7d9dd2aba"
+metafile = true
+
+[[files]]
+file = "mods/player-animation-library.pw.toml"
+hash = "c060697fefbed9075306b208c5cf0add71e94c5b9476bce0f79456982c209032"
+metafile = true
+
+[[files]]
+file = "mods/presence-footsteps.pw.toml"
+hash = "b47ba1b245120fd38b22d172b31966e9dac824db6217a97f9d26f036bc09c59a"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "b27cf84fbb2d45b83fa0c2b57dabe916601660303e1e1182e5d834ecbe9ce9d2"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "b80587fbbafad764592969e4d571c5d6f934e53569679095f63847b7ef28160a"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "8042e68a770dd93d66d62f1c304b34418bdb8784be0011ec6c966d3f09093d24"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "04a04033fd92a30327be2c3a2fa6a099c09ad15027fc76287f6f6bf5a5fcfc17"
+metafile = true

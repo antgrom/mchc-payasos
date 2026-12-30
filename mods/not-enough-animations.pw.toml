@@ -1,0 +1,13 @@
+name = "Not Enough Animations"
+filename = "notenoughanimations-fabric-1.12.8-mc26.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1b2a5675d2674897b637e5980a481564efd5d5ac"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10158141
+project-id = 433760

@@ -1,0 +1,13 @@
+name = "Presence Footsteps"
+filename = "PresenceFootsteps-1.13.4-26.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "55125a7328249413926207c7b15daeefeeb9a8af"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9930062
+project-id = 334259

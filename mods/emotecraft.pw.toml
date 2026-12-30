@@ -1,0 +1,13 @@
+name = "Emotecraft (Fabric)"
+filename = "emotecraft-for-MC26.1-26.4-3.6.0-b.build.182.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aa65715af79844f491f47a7542e0f0607830a408"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10334167
+project-id = 397809
